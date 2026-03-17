@@ -1,1 +1,1 @@
-# 2ds-my-first-re-o
+# 2ds-my-first-repo
